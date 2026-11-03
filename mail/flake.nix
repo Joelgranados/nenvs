@@ -51,13 +51,14 @@
           ++ [self.packages.${system}.default];
 
         shellHook = ''
+
+          NIX_MAIL_MUTTRC_DIR=''${NIX_MAIL_MUTTRC_DIR:-$HOME/Mail/.config};
+          NIX_MAIL_SYNC_SH=''${NIX_MAIL_SYNC_SH:-$NIX_MAIL_MUTTRC_DIR/sync.sh};
           NIX_ENV_SHELL_PROMPT_PREFIX="%F{green}(MAIL)"
           NIX_ENV_SHELL_ZSHRC_PREFIX="
-            alias mailp='neomutt -F ~/Mail/.config/.muttrc_personal';
-            alias mailk='neomutt -F ~/Mail/.config/.muttrc_korg';
-            alias mailt='neomutt -F ~/Mail/.config/.muttrc_test';
-            alias mailsyncp='~/Mail/.config/sync.sh';
-            alias mailsynck='~/Mail/.config/sync.sh';
+            alias mailw='neomutt -F ''${NIX_MAIL_MUTTRC_DIR}/.muttrc_w';
+            alias mailp='neomutt -F ''${NIX_MAIL_MUTTRC_DIR}/.muttrc_p';
+            alias mailsync=''${NIX_MAIL_SYNC_SH};
             alias lei-stage-a='lei q -v -o ~/Mail/fastmail/lei-staging --dedup=mid -t --no-save -I https://lore.kernel.org/all';
             alias lei-stage='lei q -v -o ~/Mail/fastmail/lei-staging --dedup=mid -t --no-save';
             alias aigent='sb_claude \
