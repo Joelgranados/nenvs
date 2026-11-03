@@ -59,8 +59,8 @@
             alias mailw='neomutt -F ''${NIX_MAIL_MUTTRC_DIR}/.muttrc_w';
             alias mailp='neomutt -F ''${NIX_MAIL_MUTTRC_DIR}/.muttrc_p';
             alias mailsync=''${NIX_MAIL_SYNC_SH};
-            alias lei-stage-a='lei q -v -o ~/Mail/fastmail/lei-staging --dedup=mid -t --no-save -I https://lore.kernel.org/all';
-            alias lei-stage='lei q -v -o ~/Mail/fastmail/lei-staging --dedup=mid -t --no-save';
+            alias lei-stage-a='lei q -v -o ~/Mail/lei-staging --dedup=mid -t --no-save -I https://lore.kernel.org/all';
+            alias lei-stage='lei q -v -o ~/Mail/lei-staging --dedup=mid -t --no-save';
             alias aigent='sb_claude \
               --ro-bind "$HOME"/.gitconfig.user "$HOME"/.gitconfig.user \
               --ro-bind "$HOME"/.notmuch-config "$HOME"/.notmuch-config \
