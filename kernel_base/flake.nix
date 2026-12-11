@@ -70,8 +70,9 @@
           # LLVM=1 toolchain. Keep it after gcc14 so that cc/cpp stay GCC. lld
           # is the unwrapped one; the nix ld wrapper breaks the x86 boot link
           #kernel_clang
-          llvmPackages.lld
-          llvmPackages.llvm
+          clang
+          lld
+          llvm
 
           # to send mails with b4
           msmtp
@@ -83,10 +84,10 @@
         packages = self.devShells.${system}.default.shellPkgs;
         shellHook = ''
           # Kbuild sets clang's --target; the wrapper would warn on every call
-          export NIX_CC_WRAPPER_SUPPRESS_TARGET_WARNING=1
+          #export NIX_CC_WRAPPER_SUPPRESS_TARGET_WARNING=1
           # With LLVM=1 host tools would link through the unwrapped ld.lld and
           # miss the rpath to their nix libraries; link them with ld.bfd
-          export HOSTLDFLAGS="-fuse-ld=bfd"
+          #export HOSTLDFLAGS="-fuse-ld=bfd"
         '' + ccache.devShells.${system}.default.shellHook;
       };
     };
