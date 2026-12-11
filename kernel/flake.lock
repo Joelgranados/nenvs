@@ -87,11 +87,11 @@
       },
       "locked": {
         "dir": "kernel_base",
-        "lastModified": 1796999505,
-        "narHash": "sha256-nlt6LhbGdpZDC4iKCK1ojD5Xg2cW2EEutJmXPTEHGs0=",
+        "lastModified": 1796999829,
+        "narHash": "sha256-yMnis2hMBL229lqBQ+4OVM9rYDlb0DEQyFVBeduNBuk=",
         "owner": "Joelgranados",
         "repo": "nenvs",
-        "rev": "1682c9552fdaf46cd55ad114011ed5cc65cc11c0",
+        "rev": "a4d9d68ed14710092b9196fa234f2dccfbec68fd",
         "type": "github"
       },
       "original": {
