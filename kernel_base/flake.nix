@@ -15,9 +15,7 @@
       pkgs = import nixpkgs { system = "x86_64-linux"; };
       system = "x86_64-linux";
 
-      # clang for "make LLVM=1". Kbuild passes -nostdinc together with
-      # -Werror=unused-command-line-argument, which turns the wrapper's then
-      # unused -nostdlibinc into an error.
+      # Fix the -nostdinc error by changing the wrapper flags
       kernel_clang = pkgs.llvmPackages.clang.override (old: {
         extraBuildCommands = old.extraBuildCommands + ''
           substituteInPlace $out/nix-support/cc-cflags --replace-fail \
@@ -67,8 +65,7 @@
           libmpc
           mpfr
 
-          # LLVM=1 toolchain. Keep it after gcc14 so that cc/cpp stay GCC. lld
-          # is the unwrapped one; the nix ld wrapper breaks the x86 boot link
+          # LLVM=1 toolchain.
           kernel_clang
           clang
           lld
@@ -85,8 +82,7 @@
         shellHook = ''
           # Kbuild sets clang's --target; the wrapper would warn on every call
           export NIX_CC_WRAPPER_SUPPRESS_TARGET_WARNING=1
-          # With LLVM=1 host tools would link through the unwrapped ld.lld and
-          # miss the rpath to their nix libraries; link them with ld.bfd
+          # link LLVM=1 tools with ld.bfd
           export HOSTLDFLAGS="-fuse-ld=bfd"
         '' + ccache.devShells.${system}.default.shellHook;
       };
