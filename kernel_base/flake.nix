@@ -4,7 +4,7 @@
   description = "kernel dev flake";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-25.05";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
     ccache.url = "github:Joelgranados/nenvs?dir=ccache";
     toolchain_ctl.url = "github:Joelgranados/toolchain_ctl";
     semcode.url = "github:Joelgranados/semcode?ref=15fd5a53ccaebdc5cc31cec163b64ef726ec2bb0";
