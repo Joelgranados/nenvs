@@ -18,13 +18,13 @@
       # clang for "make LLVM=1". Kbuild passes -nostdinc together with
       # -Werror=unused-command-line-argument, which turns the wrapper's then
       # unused -nostdlibinc into an error.
-      #kernel_clang = pkgs.llvmPackages.clang.override (old: {
-      #  extraBuildCommands = old.extraBuildCommands + ''
-      #    substituteInPlace $out/nix-support/cc-cflags --replace-fail \
-      #      -nostdlibinc \
-      #      "--start-no-unused-arguments -nostdlibinc --end-no-unused-arguments"
-      #  '';
-      #});
+      kernel_clang = pkgs.llvmPackages.clang.override (old: {
+        extraBuildCommands = old.extraBuildCommands + ''
+          substituteInPlace $out/nix-support/cc-cflags --replace-fail \
+            -nostdlibinc \
+            "--start-no-unused-arguments -nostdlibinc --end-no-unused-arguments"
+        '';
+      });
     in {
       packages.${system}.semcode = semcode.packages.${system}.default;
 
@@ -69,7 +69,7 @@
 
           # LLVM=1 toolchain. Keep it after gcc14 so that cc/cpp stay GCC. lld
           # is the unwrapped one; the nix ld wrapper breaks the x86 boot link
-          #kernel_clang
+          kernel_clang
           clang
           lld
           llvm
@@ -84,10 +84,10 @@
         packages = self.devShells.${system}.default.shellPkgs;
         shellHook = ''
           # Kbuild sets clang's --target; the wrapper would warn on every call
-          #export NIX_CC_WRAPPER_SUPPRESS_TARGET_WARNING=1
+          export NIX_CC_WRAPPER_SUPPRESS_TARGET_WARNING=1
           # With LLVM=1 host tools would link through the unwrapped ld.lld and
           # miss the rpath to their nix libraries; link them with ld.bfd
-          #export HOSTLDFLAGS="-fuse-ld=bfd"
+          export HOSTLDFLAGS="-fuse-ld=bfd"
         '' + ccache.devShells.${system}.default.shellHook;
       };
     };
