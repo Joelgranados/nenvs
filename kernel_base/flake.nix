@@ -78,7 +78,7 @@
           msmtp
 
           toolchain_ctl.packages.${system}.default
-          semcode.packages.${pkgs.system}.default
+          semcode.packages.${system}.default
 
         ] ++ ccache.devShells.${system}.default.shellPkgs ;
         packages = self.devShells.${system}.default.shellPkgs;
