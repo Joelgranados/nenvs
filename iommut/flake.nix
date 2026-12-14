@@ -4,7 +4,7 @@
   description = "iommutests dev flake";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-25.05";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
     env_shell.url = "github:Joelgranados/nenvs?dir=env_shell";
     libvfn.url = "github:Joelgranados/libvfn/7766ed4d1fd0e2a73e28b686735cb77abe19ff2b";
     aiagent_base.url = "github:Joelgranados/nenvs?dir=aiagent_base";
