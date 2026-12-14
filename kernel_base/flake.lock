@@ -6,11 +6,11 @@
       },
       "locked": {
         "dir": "ccache",
-        "lastModified": 1796998678,
-        "narHash": "sha256-bL4ogpcFmLX5e+ntq+UoXyrsukkPVuIk2mihEWS+nS4=",
+        "lastModified": 1797264825,
+        "narHash": "sha256-+8Yk7SdF6bT+Vbs7DvtiIziC/CqdU7fSZMf15BlHz9k=",
         "owner": "Joelgranados",
         "repo": "nenvs",
-        "rev": "779cafe3c3f90207306642703df703d38b1b6780",
+        "rev": "c852b25c1abb56136baf7ac522fdad5776136632",
         "type": "github"
       },
       "original": {
