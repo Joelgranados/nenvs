@@ -4,7 +4,7 @@
   description = "libvfn dev flake";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-25.05";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
     env_shell.url = "github:Joelgranados/nenvs?dir=env_shell";
     aiagent_base.url = "github:Joelgranados/nenvs?dir=aiagent_base";
   };
@@ -35,7 +35,7 @@
           zlib
           universal-ctags
           sphinx
-          python311Packages.sphinx-rtd-theme
+          python312Packages.sphinx-rtd-theme
           pkg-config
           libnvme
           clang-tools
