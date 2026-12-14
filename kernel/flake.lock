@@ -26,11 +26,11 @@
       },
       "locked": {
         "dir": "ccache",
-        "lastModified": 1796998678,
-        "narHash": "sha256-bL4ogpcFmLX5e+ntq+UoXyrsukkPVuIk2mihEWS+nS4=",
+        "lastModified": 1797264825,
+        "narHash": "sha256-+8Yk7SdF6bT+Vbs7DvtiIziC/CqdU7fSZMf15BlHz9k=",
         "owner": "Joelgranados",
         "repo": "nenvs",
-        "rev": "779cafe3c3f90207306642703df703d38b1b6780",
+        "rev": "c852b25c1abb56136baf7ac522fdad5776136632",
         "type": "github"
       },
       "original": {
@@ -87,11 +87,11 @@
       },
       "locked": {
         "dir": "kernel_base",
-        "lastModified": 1797001065,
-        "narHash": "sha256-ohjgPjZW932oG2fEdYTSneXch+Ql6TVFqhGx+G6CPTE=",
+        "lastModified": 1797264855,
+        "narHash": "sha256-t6rFoNireiPruEaIQvzLruQib5GY3+NNdCDvPI2nOFk=",
         "owner": "Joelgranados",
         "repo": "nenvs",
-        "rev": "a6bea96f270da393f8d46c8fad85ef8117ab1e75",
+        "rev": "428a9c8e6f3d065ca9b3ef772e516fa3eb743acf",
         "type": "github"
       },
       "original": {
