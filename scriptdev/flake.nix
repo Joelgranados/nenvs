@@ -4,7 +4,7 @@
   description = "Scripting development flake";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-25.05";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
     env_shell.url = "github:Joelgranados/nenvs?dir=env_shell";
   };
 
@@ -19,7 +19,7 @@
           bash
           bash-language-server
           shellcheck
-          python311Full
+          python3
           pyright
         ];
         packages = self.devShells.${system}.default.shellPkgs;
