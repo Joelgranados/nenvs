@@ -2,7 +2,7 @@
   description = "iommu continuous integration environment";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-25.05";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
     iommutests.url = "github:SamsungDS/iommutests/2e1cee880076607a334085faad88a242f9e3e745";
   };
 
