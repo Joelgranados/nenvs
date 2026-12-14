@@ -4,7 +4,7 @@
   description = "test flake";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-25.05";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
     env_shell.url = "../env_shell";
   };
 
