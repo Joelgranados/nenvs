@@ -23,6 +23,12 @@
 
       devShells.${system}.default = pkgs.mkShell {
         packages = [
+          pkgs.bash-language-server
+          pkgs.socat
+          pkgs.cdrtools
+          pkgs.bash
+          pkgs.shellcheck
+
           dagu.packages.${system}.default
         ]
         ++ kernel_base.devShells.${system}.default.shellPkgs
