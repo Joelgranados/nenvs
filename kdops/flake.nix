@@ -35,7 +35,7 @@
         ;
 
         shellHook = ''
-          NIX_ENV_SHELL_PROMPT_PREFIX="%F{yellow}(KDOPS-NG)"
+          NIX_ENV_SHELL_PROMPT_PREFIX="%F{yellow}(KDOPS)"
         ''
         + kernel_base.devShells.${system}.default.shellHook
         + env_shell.devShells.${system}.default.shellHook
