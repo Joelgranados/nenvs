@@ -8,7 +8,7 @@
     kernel_base.url = "github:Joelgranados/nenvs?dir=kernel_base";
 
     # This is dagu 2.28.1
-    dagu.url = "github:Joelgranados/dagu?ref=64b3cf4b6fb7504b3a57432cfa2ca73754713dac";
+    dagu.url = "github:Joelgranados/dagu?ref=bd8aec0f6c7ca2463366b97234809d70c7c969bd";
   };
 
   outputs = { self, nixpkgs, env_shell, kernel_base, dagu, ... }:

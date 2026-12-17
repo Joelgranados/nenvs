@@ -25,16 +25,16 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1797251546,
-        "narHash": "sha256-IdzvgZAg7HeapxXAkZd0gzNAxFhcI+dNPlxLsI4FqA8=",
+        "lastModified": 1797516324,
+        "narHash": "sha256-SScvJnhP1hJoJRWtILKPbqXK5Bb7QYS8UEWrlwYPjQ8=",
         "owner": "Joelgranados",
         "repo": "dagu",
-        "rev": "64b3cf4b6fb7504b3a57432cfa2ca73754713dac",
+        "rev": "bd8aec0f6c7ca2463366b97234809d70c7c969bd",
         "type": "github"
       },
       "original": {
         "owner": "Joelgranados",
-        "ref": "64b3cf4b6fb7504b3a57432cfa2ca73754713dac",
+        "ref": "bd8aec0f6c7ca2463366b97234809d70c7c969bd",
         "repo": "dagu",
         "type": "github"
       }
